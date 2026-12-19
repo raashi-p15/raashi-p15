@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @raashi-p15
-- 👀 I’m highly interested in computational biology, bioinformatics and data science.
-- 🌱 I’m currently diving deep into Python and Computational Biology, as well as interning as an Bioinformatics programmer at Meta Biosciences, Manipal.
+- 👀 I am a final year engineering student interested in Bioinformatics, Computational Biology, Cancer Genomics and Next Generation Sequencing Analysis.
+- 🌱 I’m currently diving deep into Machine learning, and single-cell transcriptomics while interning at Tata Memorial Cancer Research Centre, Mumbai.
 - 💞️ I’m looking to collaborate on open source projects in Python, R, and Bioinformatics analysis.
 - 📫 How to reach me rparashar152004@gmail.com
 - 😄 Pronouns: she/her
